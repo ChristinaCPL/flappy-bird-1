@@ -1,0 +1,28 @@
+{
+  "id": "/",
+  "name": "Hootwave",
+  "short_name": "Hootwave",
+  "description": "A one-tap neon arcade flyer. Keep a little robot owl aloft between glowing pillars and moving laser gates, grab coins and power-ups, and chase medals.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#090018",
+  "theme_color": "#090018",
+  "lang": "en",
+  "dir": "ltr",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "/icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ],
+  "screenshots": [
+    { "src": "/screenshots/play-narrow.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Flying the robo-owl through neon pillars" },
+    { "src": "/screenshots/menu-narrow.png", "sizes": "780x1688", "type": "image/png", "form_factor": "narrow", "label": "Pick Easy, Normal or Hard" },
+    { "src": "/screenshots/play-wide.png", "sizes": "1280x720", "type": "image/png", "form_factor": "wide", "label": "Hootwave on a wide screen" }
+  ]
+}

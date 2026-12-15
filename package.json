@@ -1,0 +1,10 @@
+{
+  "name": "hootwave",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hootwave: a one-tap neon arcade flyer, packaged as an installable PWA.",
+  "scripts": {
+    "dev": "npx --yes serve public -l 3000",
+    "start": "npx --yes serve public -l 3000"
+  }
+}
